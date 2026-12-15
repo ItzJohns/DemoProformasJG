@@ -1,0 +1,110 @@
+/* estilos.css: ajustes propios sobre AdminLTE */
+
+.marca-logo,
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 33px;
+  height: 33px;
+  background: #ffc107;
+  color: #343a40;
+  font-weight: 700;
+  font-size: 0.9rem;
+  opacity: 1 !important;
+}
+
+.avatar {
+  background: #6c757d;
+  color: #fff;
+}
+
+/* Avisos en la esquina */
+#avisos {
+  position: fixed;
+  top: 70px;
+  right: 16px;
+  z-index: 2000;
+  max-width: 320px;
+}
+
+.aviso {
+  margin-bottom: 8px;
+}
+
+/* Tablas */
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.acciones {
+  white-space: nowrap;
+}
+
+.text-monto {
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Líneas de la proforma */
+#tablaLineas input,
+#tablaLineas select {
+  min-width: 70px;
+}
+
+#tablaLineas .col-concepto {
+  min-width: 220px;
+}
+
+#tablaLineas .col-producto {
+  min-width: 180px;
+}
+
+.totales th {
+  font-weight: 400;
+}
+
+.totales tr:last-child th,
+.totales tr:last-child td {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+/* Vista de la proforma */
+.invoice .encabezado-proforma {
+  border-bottom: 2px solid #343a40;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.proforma-numero {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* En el celular, botones de envío a todo lo ancho */
+@media (max-width: 575.98px) {
+  .barra-envio .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .content-header h1 {
+    font-size: 1.4rem;
+  }
+}
+
+@media print {
+  .main-header,
+  .main-sidebar,
+  .main-footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .content-wrapper {
+    margin-left: 0 !important;
+  }
+}

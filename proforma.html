@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proforma | J.G Proformas</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2.0/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="hold-transition sidebar-mini layout-fixed" data-pagina="proformas">
+<div class="wrapper">
+
+  <div class="content-wrapper">
+    <section class="content-header no-print">
+      <div class="container-fluid">
+        <div class="row mb-2 align-items-center">
+          <div class="col-sm-8"><h1 id="titulo">Proforma</h1></div>
+          <div class="col-sm-4 text-sm-right"><a href="proformas.html" class="btn btn-link px-0">&larr; Volver a proformas</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="container-fluid" id="contenido">
+
+        <div class="card no-print">
+          <div class="card-body">
+            <div class="d-flex flex-wrap align-items-center mb-2">
+              <span class="mr-2">Estado:</span> <span id="estadoActual"></span>
+            </div>
+            <div class="barra-envio">
+              <button type="button" class="btn btn-success mr-1" id="btnWhatsapp"><i class="fab fa-whatsapp"></i> Enviar por WhatsApp</button>
+              <button type="button" class="btn btn-info mr-1" id="btnCorreo"><i class="fas fa-envelope"></i> Enviar por correo</button>
+              <button type="button" class="btn btn-default mr-1" id="btnPdf"><i class="fas fa-file-pdf text-danger"></i> Descargar PDF</button>
+              <a class="btn btn-default mr-1" id="btnEditar"><i class="fas fa-pen"></i> Modificar</a>
+            </div>
+            <p class="small text-muted mt-2 mb-0">Al enviar, el sistema descarga el PDF y abre WhatsApp o el correo con el mensaje listo. Adjunta el PDF descargado antes de enviar.</p>
+            <hr>
+            <div>
+              <span class="mr-2">Respuesta del cliente:</span>
+              <button type="button" class="btn btn-sm btn-outline-success mr-1" id="btnAceptada"><i class="fas fa-check"></i> Aceptó</button>
+              <button type="button" class="btn btn-sm btn-outline-danger" id="btnRechazada"><i class="fas fa-times"></i> Rechazó</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="invoice p-3 mb-3" id="documento"></div>
+
+      </div>
+    </section>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/utilidades.js"></script>
+<script src="js/layout.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2.0/dist/js/adminlte.min.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/proforma-ver.js"></script>
+</body>
+</html>

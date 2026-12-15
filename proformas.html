@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proformas | J.G Proformas</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2.0/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="hold-transition sidebar-mini layout-fixed" data-pagina="proformas">
+<div class="wrapper">
+
+  <div class="content-wrapper">
+    <section class="content-header">
+      <div class="container-fluid">
+        <div class="row mb-2 align-items-center">
+          <div class="col-sm-6"><h1>Proformas</h1></div>
+          <div class="col-sm-6 text-sm-right mt-2 mt-sm-0">
+            <a href="proforma-form.html" class="btn btn-primary"><i class="fas fa-plus"></i> Nueva proforma</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="container-fluid">
+        <div class="card">
+          <div class="card-header">
+            <div class="form-row">
+              <div class="col-sm-7 col-md-5 mb-2 mb-sm-0">
+                <input type="search" class="form-control" id="buscar" placeholder="Buscar por número o cliente" aria-label="Buscar proforma">
+              </div>
+              <div class="col-sm-5 col-md-3">
+                <select class="form-control" id="filtroEstado" aria-label="Filtrar por estado">
+                  <option value="">Todos los estados</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="card-body p-0">
+            <div class="table-responsive">
+              <table class="table table-hover mb-0">
+                <thead><tr><th>Número</th><th>Fecha</th><th>Cliente</th><th class="text-right">Total</th><th>Estado</th><th class="text-right">Acciones</th></tr></thead>
+                <tbody id="tablaProformas"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card-footer text-muted small" id="conteo"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/utilidades.js"></script>
+<script src="js/layout.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2.0/dist/js/adminlte.min.js"></script>
+<script src="js/proformas.js"></script>
+</body>
+</html>
